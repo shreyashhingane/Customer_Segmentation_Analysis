@@ -122,12 +122,63 @@ The following visualizations are included in the project.
 
 13. **Visualization 13**
 
-    ![Visualization 13](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/IMAGE_13.png)
+    ![Visualization 13]## 📊 Data Visualizations
+
+1. **Age Boxplot**
+
+   ![Age Boxplot](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/age_boxplot.png)
+
+2. **Visualization 2**
+
+   ![Visualization 2](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/age_distribution.png)
+
+3. **Visualization 3**
+
+   ![Visualization 3](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/annual_income_distribution.png)
+
+4. **Visualization 4**
+
+   ![Visualization 4](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/gender_distribution.png)
+
+5. **Visualization 5**
+
+   ![Visualization 5](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/spending_score_distribution.png)
+
+6. **Visualization 6**
+
+   ![Visualization 6](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/income_vs_spending.png)
+
+7. **Visualization 7**
+
+   ![Visualization 7](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/correlation_heatmap.png)
+
+8. **Visualization 8**
+
+   ![Visualization 8](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/elbow_method.png)
+
+9. **Visualization 9**
+
+   ![Visualization 9](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/silhouette_score.png)
+
+10. **Visualization 10**
+
+    ![Visualization 10](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/customer_clusters.png)
+
+11. **Visualization 11**
+
+    ![Visualization 11](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/cluster_analysis.png)
+
+12. **Visualization 12**
+
+    ![Visualization 12](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/pairplot.png)
+
+13. **Visualization 13**
+
+    ![Visualization 13](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/cluster_distribution.png)
 
 14. **Visualization 14**
 
-    ![Visualization 14](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/IMAGE_14.png)
-
+    ![Visualization 14](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/customer_segmentation.png)
 ## 🤖 Machine Learning – K-Means Clustering
 
 K-Means Clustering is an unsupervised Machine Learning algorithm used to divide customers into different groups based on similarities in their characteristics.
