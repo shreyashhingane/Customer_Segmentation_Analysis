@@ -68,10 +68,6 @@ The analysis includes:
 
 The following visualizations are included in the project.
 
-> Image links use GitHub's RAW format to display images directly in the README.
-
-**Note:** Replace the filename placeholders below with the exact 14 filenames from the `images` folder.
-
 1. **Age Distribution**
    
    ![Age Distribution](https://raw.githubusercontent.com/shreyashhingane/Customer_Segmentation_Analysis/main/images/age_boxplot.png)
